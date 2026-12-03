@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=700&color=00F5D4&center=true&vCenter=true&width=780&lines=Hikari+David;Blockchain+Infrastructure+Engineer;AI+Systems+%2B+Real-time+Architecture;I+ship+systems+that+settle%2C+think%2C+and+scale" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=700&color=00F5D4&center=true&vCenter=true&width=780&lines=Hikari+David;Blockchain+Infrastructure;Autonomous+Agents;Creative+Tools+%26+Games" alt="Hikari David" />
 
 ```text
 ┌──────────────────────────────────────────────────────────────────┐
@@ -23,51 +23,46 @@
 
 ## `< What I Build />`
 
-I design and build software across **blockchain, AI, gaming, and real-time infrastructure**. My work ranges from multi-chain payment systems and prediction-market agents to community games and high-volume traffic intelligence.
+I design and build software across **creative tools, blockchain, AI, gaming, and real-time infrastructure**. I enjoy turning complex ideas into useful products—from local-first animation software and multi-chain systems to community games and autonomous agents.
 
 ```text
+CREATIVITY ───► TOOLS THAT HELP PEOPLE MAKE
 TRUST ────────► VERIFIABLE SYSTEMS
 DATA ─────────► REAL-TIME DECISION ENGINES
 AGENTS ───────► ECONOMIC + AUTONOMOUS WORKFLOWS
-INTERFACES ───► FAST, INTENTIONAL, HUMAN EXPERIENCES
 ```
 
 <br>
 
-## `01 // Public Flagship`
+## `01 // StickLoom — Featured Project`
 
-<table>
-<tr>
-<td width="35%" align="center">
+### 🎬 [StickLoom](https://github.com/StickLoomStudios/stickloom)
 
-### 🪦 BARROW
+**A local animation studio for editable 2D and mechanical 3D films.**
 
-**A daily death-legacy roguelike for Reddit**
+StickLoom brings AI-assisted creation, an interactive Studio preview, and local rendering together in one creative workflow. The project is maintained by [StickLoom Studios](https://github.com/StickLoomStudios), an organization under my profile.
 
-[![BARROW](https://img.shields.io/badge/Explore-BARROW-171717?style=for-the-badge&logo=reddit&logoColor=FF4500)](https://github.com/HikariDavid/barrow)
+[![Explore StickLoom](https://img.shields.io/badge/Explore-StickLoom-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/StickLoomStudios/stickloom)
+[![Watch StickLoom films](https://img.shields.io/badge/Watch-Showcase-833AB4?style=for-the-badge&logo=instagram&logoColor=white)](https://github.com/HikariDavid/stickloom-showcase)
+[![StickLoom website](https://img.shields.io/badge/Visit-Website-00A98F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://stickloom-studios.pages.dev/)
 
-</td>
-<td>
+**Built with** `Python` `Rust` `AI` `SVG` `Blender`
 
-The dungeon remembers.
+<br>
 
-BARROW creates a shared procedural dungeon inside a Reddit post. Players fight through seeded floors, manage torch light, die with purpose, and leave graves containing loot and epitaphs for the next day's community.
+## `02 // Other Featured Work`
+
+### 🪦 [BARROW](https://github.com/HikariDavid/barrow)
+
+**A daily death-legacy roguelike for Reddit.** BARROW creates a shared procedural dungeon inside a Reddit post. Players fight through seeded floors, manage torch light, die with purpose, and leave graves containing loot and epitaphs for the next adventurers.
 
 **Built with** `Devvit Web` `Phaser 4` `Hono` `Redis` `TypeScript` `Vite`
-
-```text
-DAILY SEED ──► SHARED DUNGEON ──► DEATH ──► LEGACY GRAVE
-```
-
-</td>
-</tr>
-</table>
 
 > ⚔️ **Featured engineering:** deterministic seeded worlds · real-time Redis state · anti-cheat validation · community progression · procedural pixel art · mobile-first Reddit gameplay
 
 <br>
 
-## `02 // Selected Systems`
+## `03 // Selected Systems`
 
 ### ⛓️ Blockchain & Autonomous Markets
 
@@ -89,27 +84,29 @@ DAILY SEED ──► SHARED DUNGEON ──► DEATH ──► LEGACY GRAVE
 | [**UI-UX-CLOUT-GAME**](https://github.com/HikariDavid/UI-UX-CLOUT-GAME) | Visual systems and interface experiments for a social game |
 | [**Jeda-Tech-Academy**](https://github.com/HikariDavid/Jeda-Tech-Academy) | Educational platform and developer learning infrastructure |
 
-### 📡 Real-time & Community Infrastructure
+### 📡 Real-time, Creative & Community Infrastructure
 
 | Project | What it explores |
 |:--|:--|
 | [**jamify-kenya-traffic-app**](https://github.com/HikariDavid/jamify-kenya-traffic-app) | Live traffic intelligence and geospatial user experiences |
 | [**jamify-traffic-collector**](https://github.com/HikariDavid/jamify-traffic-collector) | Streaming location and traffic data collection pipelines |
+| [**stickloom-showcase**](https://github.com/HikariDavid/stickloom-showcase) | Animated explainers and films from Stickloom Studios |
 | [**stickloom-studios**](https://github.com/HikariDavid/stickloom-studios) | Creative production and interactive media tooling |
-| [**stickloom-newsroom**](https://github.com/HikariDavid/stickloom-newsroom) | Modern editorial and newsroom workflow systems |
+| [**stickloom-newsroom**](https://github.com/HikariDavid/stickloom-newsroom) | Editorial and newsroom workflow systems |
 | [**The-Letter-Hall**](https://github.com/HikariDavid/The-Letter-Hall) | A focused digital writing and correspondence experience |
 | [**cloud9cream**](https://github.com/HikariDavid/cloud9cream) | Brand-led web and digital commerce experimentation |
 | [**sokofy**](https://github.com/HikariDavid/sokofy) | Marketplace-style software experiments |
 
 <br>
 
-## `03 // Engineering Stack`
+## `04 // Engineering Stack`
 
 <div align="center">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -129,7 +126,7 @@ DAILY SEED ──► SHARED DUNGEON ──► DEATH ──► LEGACY GRAVE
 
 <br>
 
-## `04 // How I Think`
+## `05 // How I Think`
 
 ```mermaid
 flowchart LR
@@ -138,7 +135,7 @@ flowchart LR
     C --> D[Type the system]
     D --> E[Test failure modes]
     E --> F[Build for scale]
-    F --> G[Ship. Observe. Improve.] 
+    F --> G[Ship. Observe. Improve.]
 
     style A fill:#111827,stroke:#00F5D4,color:#F8FAFC
     style G fill:#111827,stroke:#00F5D4,color:#F8FAFC
@@ -155,11 +152,11 @@ flowchart LR
 
 <br>
 
-## `05 // GitHub`
+## `06 // GitHub`
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HikariDavid&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&icon_color=00F5D4&text_color=C9D1D9" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=HikariDavid&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&icon_color=00F5D4&text_color=C9D1D9" alt="Hikari David's GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HikariDavid&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" alt="Top languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=HikariDavid&hide_border=true&theme=tokyonight&background=0D1117&ring=00F5D4&fire=FF6B6B&currStreakLabel=00F5D4" alt="GitHub streak" />
@@ -168,28 +165,28 @@ flowchart LR
 
 <br>
 
-## `06 // Current Focus`
+## `07 // Current Focus`
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│  [01] Agent systems with secure execution and economic tools │
-│  [02] Multi-chain payments and verification infrastructure   │
-│  [03] Prediction markets, oracles, and decision systems      │
-│  [04] Real-time geospatial, social, and market data          │
-│  [05] Community-first games that run where users already are │
+│  [01] Local-first creative tools and animation workflows    │
+│  [02] Agent systems with secure execution and economic tools │
+│  [03] Multi-chain payments and verification infrastructure  │
+│  [04] Prediction markets, oracles, and decision systems     │
+│  [05] Community-first games that run where users already are│
 └──────────────────────────────────────────────────────────────┘
 ```
 
 <br>
 
-## `07 // Open to Work`
+## `08 // Open to Work`
 
 I’m interested in:
 
+- Creative tools, animation, and developer platforms
 - Blockchain infrastructure and protocol engineering
 - AI agent systems with real-world integrations
 - Real-time data and distributed architectures
-- Developer platforms and game infrastructure
 - Technical advisory, architecture, and contract work
 
 <div align="center">
