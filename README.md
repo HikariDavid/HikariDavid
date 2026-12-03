@@ -1,17 +1,19 @@
-<!-- HIKARI DAVID — SYSTEMS ENGINEER -->
+<!-- HIKARI DAVID - SYSTEMS ENGINEER -->
 
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=700&color=00F5D4&center=true&vCenter=true&width=780&lines=Hikari+David;Blockchain+Infrastructure;Autonomous+Agents;Creative+Tools+%26+Games" alt="Hikari David" />
 
 ```text
-┌──────────────────────────────────────────────────────────────────┐
-│  HIKARI DAVID                                                    │
-│                                                                  │
-│  [ systems ]  [ infrastructure ]  [ autonomous agents ]         │
-│                                                                  │
-│  Building reliable software where speed, money, and trust meet. │
-└──────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                             │
+│  HIKARI DAVID                                                               │
+│                                                                             │
+│  [ systems ]  [ infrastructure ]  [ autonomous agents ]                     │
+│                                                                             │
+│  Building reliable software where speed, money, and trust meet.             │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
 ```
 
 [![GitHub](https://img.shields.io/badge/GitHub-HikariDavid-181717?style=for-the-badge&logo=github)](https://github.com/HikariDavid)
@@ -26,17 +28,17 @@
 I design and build software across **creative tools, blockchain, AI, gaming, and real-time infrastructure**. I enjoy turning complex ideas into useful products—from local-first animation software and multi-chain systems to community games and autonomous agents.
 
 ```text
-CREATIVITY ───► TOOLS THAT HELP PEOPLE MAKE
-TRUST ────────► VERIFIABLE SYSTEMS
-DATA ─────────► REAL-TIME DECISION ENGINES
-AGENTS ───────► ECONOMIC + AUTONOMOUS WORKFLOWS
+CREATIVITY ─────── TOOLS THAT HELP PEOPLE MAKE
+TRUST ──────────── VERIFIABLE SYSTEMS
+DATA ───────────── REAL-TIME DECISION ENGINES
+AGENTS ─────────── ECONOMIC + AUTONOMOUS WORKFLOWS
 ```
 
 <br>
 
 ## `01 // StickLoom — Featured Project`
 
-### 🎬 [StickLoom](https://github.com/StickLoomStudios/stickloom)
+### 🧬 [StickLoom](https://github.com/StickLoomStudios/stickloom)
 
 **A local animation studio for editable 2D and mechanical 3D films.**
 
@@ -46,25 +48,25 @@ StickLoom brings AI-assisted creation, an interactive Studio preview, and local 
 [![Watch StickLoom films](https://img.shields.io/badge/Watch-Showcase-833AB4?style=for-the-badge&logo=instagram&logoColor=white)](https://github.com/HikariDavid/stickloom-showcase)
 [![StickLoom website](https://img.shields.io/badge/Visit-Website-00A98F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://stickloom-studios.pages.dev/)
 
-**Built with** `Python` `Rust` `AI` `SVG` `Blender`
+**Built with:** `Python` `Rust` `AI` `SVG` `Blender`
 
 <br>
 
 ## `02 // Other Featured Work`
 
-### 🪦 [BARROW](https://github.com/HikariDavid/barrow)
+### 🎮 [BARROW](https://github.com/HikariDavid/barrow)
 
 **A daily death-legacy roguelike for Reddit.** BARROW creates a shared procedural dungeon inside a Reddit post. Players fight through seeded floors, manage torch light, die with purpose, and leave graves containing loot and epitaphs for the next adventurers.
 
-**Built with** `Devvit Web` `Phaser 4` `Hono` `Redis` `TypeScript` `Vite`
+**Built with:** `Devvit Web` `Phaser 4` `Hono` `Redis` `TypeScript` `Vite`
 
-> ⚔️ **Featured engineering:** deterministic seeded worlds · real-time Redis state · anti-cheat validation · community progression · procedural pixel art · mobile-first Reddit gameplay
+> ⚠️ **Featured engineering:** deterministic seeded worlds × real-time Redis state × anti-cheat validation × community progression × procedural pixel art × mobile-first Reddit gameplay
 
 <br>
 
 ## `03 // Selected Systems`
 
-### ⛓️ Blockchain & Autonomous Markets
+### 🧱 Blockchain & Autonomous Markets
 
 | Project | What it explores |
 |:--|:--|
@@ -74,7 +76,7 @@ StickLoom brings AI-assisted creation, an interactive Studio preview, and local 
 | [**tribes-solana**](https://github.com/HikariDavid/tribes-solana) | Community and token-oriented experimentation on Solana |
 | [**Recourse**](https://github.com/HikariDavid/Recourse) | Protocol-oriented software and on-chain recourse mechanisms |
 
-### 🤖 AI, Games & Social Products
+### 🧑‍🚀 AI, Games & Social Products
 
 | Project | What it explores |
 |:--|:--|
@@ -84,7 +86,7 @@ StickLoom brings AI-assisted creation, an interactive Studio preview, and local 
 | [**UI-UX-CLOUT-GAME**](https://github.com/HikariDavid/UI-UX-CLOUT-GAME) | Visual systems and interface experiments for a social game |
 | [**Jeda-Tech-Academy**](https://github.com/HikariDavid/Jeda-Tech-Academy) | Educational platform and developer learning infrastructure |
 
-### 📡 Real-time, Creative & Community Infrastructure
+### 🏙️ Real-time, Creative & Community Infrastructure
 
 | Project | What it explores |
 |:--|:--|
@@ -112,7 +114,7 @@ StickLoom brings AI-assisted creation, an interactive Studio preview, and local 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36E00?style=for-the-badge&logo=hono&logoColor=white)
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
@@ -168,13 +170,13 @@ flowchart LR
 ## `07 // Current Focus`
 
 ```text
-┌──────────────────────────────────────────────────────────────┐
-│  [01] Local-first creative tools and animation workflows    │
-│  [02] Agent systems with secure execution and economic tools │
-│  [03] Multi-chain payments and verification infrastructure  │
-│  [04] Prediction markets, oracles, and decision systems     │
-│  [05] Community-first games that run where users already are│
-└──────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  [01] Local-first creative tools and animation workflows                      │
+│  [02] Agent systems with secure execution and economic tools                  │
+│  [03] Multi-chain payments and verification infrastructure                    │
+│  [04] Prediction markets, oracles, and decision systems                       │
+│  [05] Community-first games that run where users already are                 │
+└─────────────────────────────────────────────────────────────────────────────┘
 ```
 
 <br>
